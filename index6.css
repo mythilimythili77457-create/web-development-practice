@@ -1,0 +1,34 @@
+body{
+    background-color: rgb(228, 150, 215);
+}
+h1{
+    color: rebeccapurple;
+    padding: 30px 40px;
+    border-radius: 20px;
+    text-align: center;
+    width: 300px;
+}
+h2{
+    margin-bottom: 8px;
+}
+input{
+    background-color: plum;
+    padding: 10px;
+    width: 60px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+button{
+    background-color: rgb(132, 231, 145);
+    padding: 10px;
+    border-radius: 5px;
+    color: cornflowerblue;
+    cursor: pointer;
+}
+button:hover{
+    background: mediumseagreen;
+}
+#output{
+    margin-top: 15px;
+    font-weight: bold;
+}
